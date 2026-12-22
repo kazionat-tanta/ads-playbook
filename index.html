@@ -79,7 +79,9 @@ td.num,th.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 a{color:#0b5d57}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--muted)}
 .toc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;margin-top:8px}
-.toc ol{margin:6px 0;padding-inline-start:20px;font-size:15px}
+.toc ol{margin:6px 0;padding-inline-start:0;list-style:none;counter-reset:toc;font-size:15px}
+.toc li{counter-increment:toc;margin:4px 0}
+.toc li::before{content:counter(toc) ". ";color:var(--muted);font-size:13px}
 .toc a{text-decoration:none}
 .toc a:hover{text-decoration:underline}
 @media print{body{background:#fff}header.top{background:#fff;color:#000}.toc{display:none}}
