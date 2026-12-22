@@ -72,7 +72,7 @@ td.num,th.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .check input{margin-top:6px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--accent)}
 .check input:checked + span{color:var(--muted);text-decoration:line-through}
 .note{font-size:14px;color:var(--muted)}
-.rng{unicode-bidi:isolate;direction:ltr}
+.rng{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
 .srcs{font-size:14.5px}
 .srcs li{margin:9px 0}
 .srcs a{color:#0b5d57;word-break:break-word}
@@ -90,7 +90,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <div class="inner">
     <p class="kicker">دليل داخلي · نسخة 1</p>
     <h1>دليل الإعلان القصير: من الفكرة للتصدير</h1>
-    <p>القواعد اللي بنشتغل بيها في كل إعلان رأسي بنعمله: <span class="rng">20–40</span> ثانية، 1080×1920، تعليق صوتي بالمصري. مبني على مصادر منصات وأبحاث قياس، مش على رأي.</p>
+    <p>القواعد اللي بنشتغل بيها في كل إعلان رأسي بنعمله: <span class="rng">20–40</span> ثانية، <span class="rng">1080×1920</span>، تعليق صوتي بالمصري. مبني على مصادر منصات وأبحاث قياس، مش على رأي.</p>
     <div class="meta">22 ديسمبر 2026 · بيخدم إعلانات المنتجات وإعلانات العقارات (شورتس) · أي تحديث للمنصات يتراجع قبل النشر</div>
   </div>
 </header>
@@ -128,7 +128,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <li><b>الصورة تتغير كل ما الجملة تتغير.</b> مفيش معدل قطع «صح»؛ فيه معدل بيخدم اللي بتقوله. في إعلانات المنتجات المقاس وسيط 0٫8 ثانية للّقطة، وفي الفيلم اللي بيتكلم <span class="rng">2–6</span> ثواني.</li>
   <li><b>اكتب للسمع وللعين في نفس الوقت.</b> نسبة كبيرة بتتفرج من غير صوت. الكابشن المدمج لازم يفهم لوحده، ومعدل قراءة النص <span class="rng">5–10</span> كلمات في الثانية كحد أقصى.</li>
   <li><b>مفيش فريم أسود ومفيش صمت.</b> في 10 فيديوهات ناجحة اتقاسوا فريم بفريم: صفر فريم أسود، وصفر ثانية صمت. أول صوت عند 0٫018 ثانية في المتوسط — مفيش fade-in.</li>
-  <li><b>الصوت متوازن، مش عالي.</b> المنصات بتطبّع الصوت لعند -14 LUFS وبترجّع اللي أعلى لتحت. سلّم -14 LUFS وذروة -1 dBTP، وخلي التعليق فوق الموسيقى بـ6–9 dB.</li>
+  <li><b>الصوت متوازن، مش عالي.</b> المنصات بتطبّع الصوت لعند -14 LUFS وبترجّع اللي أعلى لتحت. سلّم -14 LUFS وذروة -1 dBTP، وخلي التعليق فوق الموسيقى بـ<span class="rng">6–9</span> dB.</li>
   <li><b>الإعلان بيتقفل في آخر 3 ثواني.</b> دعوة واحدة واضحة، مكتوبة ومسموعة، مع سبب للتحرك دلوقتي — مش «اعرف أكتر».</li>
 </ol>
 
@@ -252,11 +252,11 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <table>
   <thead><tr><th>طول اللقطة</th><th>بتشيل إيه</th><th>ماينفعش تشيل</th></tr></thead>
   <tbody>
-    <tr><td class="num">0٫1–0٫3 ث</td><td>كلمة واحدة، إشارة، خطوة في اللون</td><td>حاجة المشاهد لازم يتعرف عليها من الأول</td></tr>
-    <tr><td class="num">0٫4–0٫8 ث</td><td>حركة واحدة مفهومة، لفة منتج، وش بيسجّل حاجة</td><td>فكرتين في لقطة واحدة</td></tr>
-    <tr><td class="num">0٫9–1٫6 ث</td><td>لقطة ليها قوس داخلي: حاجة تبدأ وتخلص</td><td>لقطة ساكنة مفيهاش حدث</td></tr>
-    <tr><td class="num">1٫7–2٫5 ث</td><td>سقف اللقطة المصوّرة، ومسموح لو استحقت</td><td>لقطات مولّدة مفيهاش حركة حقيقية</td></tr>
-    <tr><td class="num">2٫6–3٫0 ث</td><td>كروت نص بس، لأن القراية أبطأ من النظر</td><td>أي لقطة مفيهاش كلام</td></tr>
+    <tr><td class="num">0٫<span class="rng">1–0</span>٫3 ث</td><td>كلمة واحدة، إشارة، خطوة في اللون</td><td>حاجة المشاهد لازم يتعرف عليها من الأول</td></tr>
+    <tr><td class="num">0٫<span class="rng">4–0</span>٫8 ث</td><td>حركة واحدة مفهومة، لفة منتج، وش بيسجّل حاجة</td><td>فكرتين في لقطة واحدة</td></tr>
+    <tr><td class="num">0٫<span class="rng">9–1</span>٫6 ث</td><td>لقطة ليها قوس داخلي: حاجة تبدأ وتخلص</td><td>لقطة ساكنة مفيهاش حدث</td></tr>
+    <tr><td class="num">1٫<span class="rng">7–2</span>٫5 ث</td><td>سقف اللقطة المصوّرة، ومسموح لو استحقت</td><td>لقطات مولّدة مفيهاش حركة حقيقية</td></tr>
+    <tr><td class="num">2٫<span class="rng">6–3</span>٫0 ث</td><td>كروت نص بس، لأن القراية أبطأ من النظر</td><td>أي لقطة مفيهاش كلام</td></tr>
     <tr><td class="num">أكتر من 3 ث</td><td>لقطة واحدة ليها قوس حقيقي</td><td>كل الباقي</td></tr>
   </tbody>
 </table>
@@ -319,7 +319,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 </div>
 
 <ul>
-  <li><b>كلام + موسيقى مع بعض.</b> ميتا قاست إن استخدام الصوت والكلام سوا بيرفع فرصة الإعلان إنه يبقى في أفضل 20٪ في نية الشراء (2٫0–2٫1 ضعف)، وإن الريلز اللي فيها وش حقيقي وصوت معبّر بتجيب 8٪ تحويلات أكتر لكل جنيه.</li>
+  <li><b>كلام + موسيقى مع بعض.</b> ميتا قاست إن استخدام الصوت والكلام سوا بيرفع فرصة الإعلان إنه يبقى في أفضل 20٪ في نية الشراء (2٫<span class="rng">0–2</span>٫1 ضعف)، وإن الريلز اللي فيها وش حقيقي وصوت معبّر بتجيب 8٪ تحويلات أكتر لكل جنيه.</li>
   <li><b>اخفض الموسيقى تحت الكلام</b> (ducking)، ومتسيبش الموسيقى تعلى في لحظة السعر أو الدعوة.</li>
   <li><b>مؤثر صوتي واحد لكل حدث</b> — ظهور منتج، انتقال، إغلاق. الصوت الزيادة بيشتت.</li>
   <li><b>الموسيقى بترخيص.</b> الترندات الصوتية مش دايمًا مسموحة للحسابات التجارية أو للإعلانات المدفوعة. راجع مكتبة المنصة التجارية قبل النشر.</li>
@@ -349,7 +349,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <tbody>
     <tr><td>ريلز (ميتا)</td><td>سيب 14٪ فوق، 35٪ تحت، 6٪ على كل جنب فاضي من النص والشعار</td><td class="num">≈ 270 / 670 / 65</td></tr>
     <tr><td>تيك توك</td><td>مفيش رقم منشور: المنطقة بتتحدد بالمقاس وطول الوصف والإضافات. بتنزّل قوالب جاهزة</td><td class="num">قالب المنصة</td></tr>
-    <tr><td>شورتس (جوجل)</td><td>دايرجرام للمنطقة الآمنة في 1080×1920، المقاسات جوه الصورة</td><td class="num">دايرجرام</td></tr>
+    <tr><td>شورتس (جوجل)</td><td>دايرجرام للمنطقة الآمنة في <span class="rng">1080×1920</span>، المقاسات جوه الصورة</td><td class="num">دايرجرام</td></tr>
   </tbody>
 </table>
 </div>
@@ -409,14 +409,14 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <p class="lead">أربعتاشر بند. لو بند واحد مش متأكد منه، الفيديو مش جاهز.</p>
 
 <ul class="check">
-  <li><input type="checkbox" id="c1"><span for="c1">الفيديو 1080×1920 من أول المشروع، مش محوّل في الآخر.</span></li>
+  <li><input type="checkbox" id="c1"><span for="c1">الفيديو <span class="rng">1080×1920</span> من أول المشروع، مش محوّل في الآخر.</span></li>
   <li><input type="checkbox" id="c2"><span>أول فريم فيه حدث (حركة/وش/تغيير)، مش لقطة ثابتة، ومفيش انترو.</span></li>
   <li><input type="checkbox" id="c3"><span>الخطّاف مفهوم في أول ثانيتين، والنص المكتوب بيقول نفس الجملة.</span></li>
   <li><input type="checkbox" id="c4"><span>إعلان واحد، رسالة واحدة، دعوة واحدة.</span></li>
   <li><input type="checkbox" id="c5"><span>السكريبت <span class="rng">70–80</span> كلمة للـ30 ثانية (أو <span class="rng">35–40</span> للـ15)، ومقروء بصوت عالي من غير تعثر.</span></li>
   <li><input type="checkbox" id="c6"><span>التعليق بالمصري، والنبرة حكاية مش بيع.</span></li>
   <li><input type="checkbox" id="c7"><span>مفيش فريم أسود ولا ثانية صمت، وأول صوت في الفريم الأول.</span></li>
-  <li><input type="checkbox" id="c8"><span>الجهارة -14 LUFS والذروة -1 dBTP، والكلام أعلى من الموسيقى بـ6–9 dB.</span></li>
+  <li><input type="checkbox" id="c8"><span>الجهارة -14 LUFS والذروة -1 dBTP، والكلام أعلى من الموسيقى بـ<span class="rng">6–9</span> dB.</span></li>
   <li><input type="checkbox" id="c9"><span>الكابشن 6 كلمات أو أقل في السطر، وبيتفهم من غير صوت.</span></li>
   <li><input type="checkbox" id="c10"><span>العربي متصل الحروف وصح الاتجاه، والأرقام بشكل واحد، وكل سطر اتقرا في الفيديو النهائي.</span></li>
   <li><input type="checkbox" id="c11"><span>كل النصوص والوش والسعر جوه المنطقة الآمنة، ومتشيّك في التطبيق على موبايل.</span></li>
@@ -537,13 +537,13 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <li>Meta Business — <a href="https://business.meta.com/news/the-science-of-the-hook-how-to-supercharge-your-reels-performance/">The Science of the Hook (15 ديسمبر 2025)</a>: أنواع الخطّاف، وأثر الصوت (+13٪ تحويلات).</li>
   <li>Meta Business — <a href="https://business.meta.com/news/reels-creative-strategies/">Deconstructing the Power of Reels (2 ديسمبر 2025)</a>: البراند والرسالة في أول 5 ثواني (1٫7×)، الدعوة (1٫9×)، المنتج أكتر من مرة (2٫7×)، كلام + موسيقى (2٫1×).</li>
   <li>Meta / AppsFlyer / Dentsu — <a href="https://business.meta.com/news/report-state-creative-optimization-meta-appsflyer-dentsu-creative/">State of Creative Optimization 2025 (4 يونيو 2025)</a>: خطّاف عاطفي في أول ثانيتين، 9:16 بصوت + وش + نص = CPA أقل 16٪، وش + صوت معبّر = +8٪ تحويلات لكل جنيه.</li>
-  <li>Sprout Social — <a href="https://sproutsocial.com/insights/social-media-video-specs-guide/">Ultimate 2026 Social Media Video Specs Guide (3 ديسمبر 2026)</a>: 1080×1920، MP4/H.264/AAC، نسب المنطقة الآمنة للريلز (14٪/35٪/6٪)، حدود المدة لكل منصة.</li>
-  <li>Ad-Preflight — <a href="https://ad-preflight.com/tiktok-video-ad-specs">TikTok video ad specs, dated (مقروءة 10 نوفمبر 2026)</a>: 9:16 بحد أدنى 540×960، 516 kbps للبيع بالمزاد، 2500 kbps للحجز، 500 ميجا، حتى 10 دقايق.</li>
+  <li>Sprout Social — <a href="https://sproutsocial.com/insights/social-media-video-specs-guide/">Ultimate 2026 Social Media Video Specs Guide (3 ديسمبر 2026)</a>: <span class="rng">1080×1920</span>، MP4/H.264/AAC، نسب المنطقة الآمنة للريلز (14٪/35٪/6٪)، حدود المدة لكل منصة.</li>
+  <li>Ad-Preflight — <a href="https://ad-preflight.com/tiktok-video-ad-specs">TikTok video ad specs, dated (مقروءة 10 نوفمبر 2026)</a>: 9:16 بحد أدنى <span class="rng">540×960</span>، 516 kbps للبيع بالمزاد، 2500 kbps للحجز، 500 ميجا، حتى 10 دقايق.</li>
   <li>YouTube Help — <a href="https://support.google.com/youtube/answer/15424877?hl=en">Understand three-minute YouTube Shorts</a>: الشورتس لحد 3 دقايق.</li>
   <li>NBK Social — <a href="https://www.nbksocial.com/journal/nobody-agrees-where-the-safe-zone-ends/">Nobody Agrees Where the Safe Zone Ends (تحديث 16 سبتمبر 2026)</a>: اختلاف أرقام المناطق الآمنة، ونسب ميتا، وإن تيك توك مش بتنشر رقم.</li>
-  <li>ClipSDK — <a href="https://clipsdk.com/guides/tiktok-safe-zones">TikTok safe zones in pixels</a>: جداول المناطق الآمنة في 1080×1920.</li>
+  <li>ClipSDK — <a href="https://clipsdk.com/guides/tiktok-safe-zones">TikTok safe zones in pixels</a>: جداول المناطق الآمنة في <span class="rng">1080×1920</span>.</li>
   <li>Northwest Media Systems — <a href="https://northwestmediasystems.com/blog/platform-loudness-standards-cheat-sheet-editors/">Platform Loudness Standards Cheat Sheet (2026)</a>: -14 LUFS و-1 dBTP للسوشيال، وليه رفع الجهارة بيضر.</li>
-  <li>ViewMade — <a href="https://viewmade.com/blog/shorts-cut-rhythm-measured">We measured the cut rhythm of Shorts that work (10 أغسطس 2026)</a>: 8٫2–25٫1 قطعة/دقيقة، وسيط لقطة <span class="rng">2–6</span> ثواني، صفر فريم أسود وصفر صمت.</li>
+  <li>ViewMade — <a href="https://viewmade.com/blog/shorts-cut-rhythm-measured">We measured the cut rhythm of Shorts that work (10 أغسطس 2026)</a>: 8٫<span class="rng">2–25</span>٫1 قطعة/دقيقة، وسيط لقطة <span class="rng">2–6</span> ثواني، صفر فريم أسود وصفر صمت.</li>
   <li>Sutra Haus — <a href="https://sutrahaus.com/blog/how-a-15-second-ad-is-built/">How a Short Video Ad Is Built</a>: 48 إعلان مقاس — وسيط طول اللقطة 0٫83 ثانية، أول صوت عند 0٫018 ثانية، زمن بقاء النص 0٫35 ثانية/كلمة، ظهور البراند <span class="rng">20–30</span>٪ من المدة، 5٪ ارتفاع حرف.</li>
   <li>AdFace — <a href="https://www.adface.ai/blog/ugc-ad-script-template">UGC ad script template (27 أكتوبر 2026)</a> و<a href="https://www.adface.ai/ar/blog/ugc-ad-script-template">النسخة العربية</a>: مراحل الـ30 ثانية، عدد الكلمات، 2٫5 كلمة/ثانية.</li>
   <li>إعلاني (وكالة مصرية) — <a href="https://aelaany.com/ar/blog/video-script-that-sells/">إزاي تكتب سكريبت فيديو بيبيع (مايو 2026)</a>: هيكل الخمس أجزاء، <span class="rng">130–150</span> كلمة/دقيقة، دعوة واحدة محددة.</li>
@@ -552,7 +552,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 
 <footer>
   <p>الدليل ده بيتحدّث: أي رقم منقول من منصة بيتعاد التأكد منه قبل أول فيديو في كل شهر، وأي تغيير في واجهة المنصات بيتراجع على الموبايل.</p>
-  <p>اتعمل لشغل أحمد سلامة — إعلانات منتجات وإعلانات عقارية، تعليق صوتي بالمصري، <span class="rng">20–40</span> ثانية، 1080×1920.</p>
+  <p>اتعمل لشغل أحمد سلامة — إعلانات منتجات وإعلانات عقارية، تعليق صوتي بالمصري، <span class="rng">20–40</span> ثانية، <span class="rng">1080×1920</span>.</p>
 </footer>
 </div>
 </body>
